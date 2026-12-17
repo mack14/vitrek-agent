@@ -1,0 +1,8 @@
+# Packages are distributed through GitHub Releases, not Git history.
+dist/
+*.deb
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
